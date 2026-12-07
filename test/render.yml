@@ -71,6 +71,8 @@
       ansible.builtin.assert:
         that:
           - (item.content | b64decode) is not search('(?m)^\s*reports_remote_config:')
+          # GHSA-c35f-chp7-9chr: keep connection settings offers off.
+          - (item.content | b64decode) is not search('(?m)^\s*accepts_opamp_connection_settings:\s*true')
           - "'xscaler.distribution: xscaler-collector' in (item.content | b64decode)"
           - "'reports_heartbeat: true' in (item.content | b64decode)"
           - "'otelcol-contrib' not in (item.content | b64decode)"
