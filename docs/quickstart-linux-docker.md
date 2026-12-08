@@ -75,7 +75,7 @@ Then confirm the host appears in fleet manager with `agent_profile=linux_host`.
 | `--user` | SSH username | `root` |
 | `--env` | `environment` label sent to fleet manager | `prod` |
 | `--region` | `region` label sent to fleet manager | `us` |
-| `--collector-version` | `xscaler-collector` version to install | `0.6.0` |
+| `--collector-version` | `xscaler-collector` version to install | `0.12.0` |
 | `--check` | Dry run — show changes without applying | off |
 | `--build` | Force-rebuild the installer image from source | off |
 

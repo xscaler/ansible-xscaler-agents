@@ -23,7 +23,7 @@
 #   --user      SSH username override (default: root, or user from user@host)
 #   --env       Environment label (default: prod)
 #   --region    Region label (default: us)
-#   --collector-version  xscaler-collector version to install (default: the role default, 0.6.0)
+#   --collector-version  xscaler-collector version to install (default: the role default, 0.12.0)
 #   --check     Dry run — show what would change without applying
 #   --verify    Run the verify playbook instead of the install playbook
 #   --build     Force-rebuild the installer image (auto-built on first run)

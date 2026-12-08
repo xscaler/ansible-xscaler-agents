@@ -61,7 +61,7 @@ GitHub release.
 
 ## Versions
 
-`xscaler_collector_version` (default `0.6.0`) pins the package version. Set
+`xscaler_collector_version` (default `0.12.0`) pins the package version. Set
 `opampsupervisor_packages_channel: testing` to follow release candidates. The
 variables `otelcol_version` and `opampsupervisor_version` are gone; the playbooks
 stop with an error if an inventory still sets them.

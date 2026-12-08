@@ -25,6 +25,6 @@
       - xscaler_collector_version | string is match('^[0-9]+\.[0-9]+\.[0-9]+')
     fail_msg: >-
       xscaler_opamp_endpoint and an xse_ xscaler_enrollment_token must be set,
-      and xscaler_collector_version must look like 0.6.0.
+      and xscaler_collector_version must look like 0.12.0.
       Put xscaler_enrollment_token in an ansible-vault file.
     quiet: true

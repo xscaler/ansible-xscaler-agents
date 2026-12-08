@@ -9,11 +9,18 @@ server:
     Authorization: "Bearer xse_..."
 ```
 
-The `xse_` value is an enrollment token minted in the xScaler portal. On first
-connect, `agent-api` validates the enrollment token, registers the agent, and
-returns a per-agent `xag_` credential through OpAMP connection settings. The
-supervisor stores that credential in its storage directory and reuses it on
-restart.
+The `xse_` value is an enrollment token minted in the xScaler portal. On each
+connect, `agent-api` validates the enrollment token and registers (or finds)
+the agent. It also offers a per-agent `xag_` credential through OpAMP
+connection settings, but the role does not accept that offer: the supervisor
+config leaves `accepts_opamp_connection_settings` off, as the xscaler-collector
+packages and Helm chart do, because supervisors before 0.165.0 stop verifying
+the server's TLS certificate after such an offer (GHSA-c35f-chp7-9chr). The
+supervisor therefore presents the enrollment token every time it connects.
+
+Use an enrollment token with no use limit and no expiry for hosts installed by
+this role. A token with a use limit, or one that expires, stops working for
+these hosts once it is used up or expires, and they then fail to reconnect.
 
 ## Store the Enrollment Token
 

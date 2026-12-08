@@ -15,7 +15,11 @@ server:
 
 capabilities:
   accepts_remote_config: true
-  accepts_opamp_connection_settings: true
+  # Leave accepts_opamp_connection_settings unset (false), as the
+  # xscaler-collector packages and Helm chart do. Supervisors before 0.165.0
+  # turn off TLS server verification after a connection settings offer
+  # without a certificate (GHSA-c35f-chp7-9chr). With it off, the supervisor
+  # keeps connecting with the enrollment token, which agent-api accepts.
   reports_effective_config: true
   # Do not add reports_remote_config: supervisor 0.163 sends remote config
   # status whenever accepts_remote_config is on and refuses to start with it.

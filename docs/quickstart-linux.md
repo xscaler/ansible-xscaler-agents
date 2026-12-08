@@ -5,7 +5,7 @@ Enroll Linux servers with xScaler fleet manager.
 ## Overview
 
 The role adds the signed xScaler package repository (`packages.xscalerlabs.com`),
-installs `xscaler-collector` at `xscaler_collector_version` (default `0.6.0`),
+installs `xscaler-collector` at `xscaler_collector_version` (default `0.12.0`),
 writes `/etc/xscaler-collector/supervisor.yaml` and the token in
 `/etc/xscaler-collector/xscaler-collector.env`, and starts the `xscaler-collector`
 service, which is the OpAMP supervisor.

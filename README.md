@@ -11,7 +11,7 @@ flow collector config.
 Linux hosts get the package from the signed repository at
 `packages.xscalerlabs.com`; Windows hosts get the MSI from the
 `xscaler/xscaler-agent` GitHub release. The version is pinned with
-`xscaler_collector_version` (default `0.6.0`). Hosts that ran an earlier version
+`xscaler_collector_version` (default `0.12.0`). Hosts that ran an earlier version
 of this role have `otelcol-contrib` and `opampsupervisor` removed on the next run.
 `otelcol_version` and `opampsupervisor_version` no longer exist; the playbooks stop
 with a clear error if an inventory still sets them.

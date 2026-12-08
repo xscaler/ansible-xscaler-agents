@@ -1,6 +1,6 @@
 ---
 # xscaler-collector release to install (package version, no leading "v").
-xscaler_collector_version: "0.6.0"
+xscaler_collector_version: "0.12.0"
 
 xscaler_opamp_endpoint: "wss://agents.xscalerlabs.com/v1/opamp"
 xscaler_agent_name: "{{ inventory_hostname }}"
