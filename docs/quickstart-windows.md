@@ -5,7 +5,7 @@ Enroll Windows servers with xScaler fleet manager.
 ## Overview
 
 The role installs the `xscaler-collector` MSI from the `xscaler/xscaler-agent`
-GitHub release at `xscaler_collector_version` (default `0.6.0`), renders
+GitHub release at `xscaler_collector_version` (default `0.12.0`), renders
 `C:\ProgramData\xScaler Collector\supervisor.yaml`, and starts the
 `xscaler-collector` service, which is the OpAMP supervisor.
 

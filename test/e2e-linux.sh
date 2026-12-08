@@ -8,7 +8,7 @@ cd "$(dirname "$0")/.."
 
 IMG="${E2E_IMAGE:-geerlingguy/docker-ubuntu2204-ansible:latest}"
 NAME="xs-e2e-linux"
-XSCALER_COLLECTOR_VERSION="${XSCALER_COLLECTOR_VERSION:-0.6.0}"
+XSCALER_COLLECTOR_VERSION="${XSCALER_COLLECTOR_VERSION:-0.12.0}"
 
 cleanup() { docker rm -f "$NAME" >/dev/null 2>&1 || true; }
 trap cleanup EXIT
